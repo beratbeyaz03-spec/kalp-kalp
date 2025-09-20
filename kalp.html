@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>❤️ Kalp Açılış</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+    }
+    iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at center, #d90429, #8d0033);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 10;
+    }
+    svg {
+      width: 220px;
+      height: 220px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Senin siten -->
+  <iframe src="https://www.google.com"></iframe> <!-- 🔗 Buraya kendi siteni yaz -->
+
+  <!-- Açılış kalbi -->
+  <div class="overlay" id="overlay">
+    <svg viewBox="0 0 512 512" onclick="document.getElementById('overlay').style.display='none'">
+      <defs>
+        <linearGradient id="heartGradient" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#ff5f6d"/>
+          <stop offset="50%" stop-color="#ff0000"/>
+          <stop offset="100%" stop-color="#7a0000"/>
+        </linearGradient>
+        <radialGradient id="shine" cx="30%" cy="30%" r="40%">
+          <stop offset="0%" stop-color="rgba(255,255,255,0.9)"/>
+          <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+        </radialGradient>
+      </defs>
+
+      <path d="M256 464
+        C176 384, 64 304, 64 192
+        C64 112, 128 64, 192 64
+        C224 64, 256 96, 256 128
+        C256 96, 288 64, 320 64
+        C384 64, 448 112, 448 192
+        C448 304, 336 384, 256 464
+        Z"
+        fill="url(#heartGradient)"
+        filter="drop-shadow(0 0 20px rgba(255,0,0,0.7)) drop-shadow(0 0 40px rgba(255,0,0,0.9))"/>
+      <ellipse cx="200" cy="150" rx="110" ry="60" fill="url(#shine)"/>
+    </svg>
+  </div>
+
+</body>
+</html>
